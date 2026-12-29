@@ -1,3 +1,7 @@
+[![DOI](https://zenodo.org/badge/github/1517077196.svg)](https://doi.org/10.5281/zenodo.25767556)
+
+DOI: https://doi.org/10.5281/zenodo.25767556
+
 # Raptor BACsim v1.0.6
 
 Scientific model: Raptor Pharm & Tox, Ltd.
