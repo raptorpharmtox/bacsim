@@ -1,0 +1,136 @@
+RAPTOR BACSIM — LICENSE
+Version 1.0
+
+Copyright (c) 2026 Raptor Pharm & Tox, Ltd. All rights reserved,
+except as expressly granted below.
+
+1. SCOPE
+
+This license applies to the software in this repository, including its
+source code, compiled application files, user interface, documentation,
+and tests, to the extent Raptor Pharm & Tox, Ltd. ("Raptor") holds rights
+in those materials (collectively, the "Software").
+
+The Software is made available to support scientific transparency,
+education, evaluation, and reproducibility. It is source-available
+proprietary software, not open-source software.
+
+2. PERMITTED ACCESS AND USE
+
+Subject to these terms, Raptor grants you a worldwide, nonexclusive,
+royalty-free, nontransferable, and nonsublicensable permission to:
+
+(a) Access and use an official Raptor-hosted instance of the Software
+    without a license fee for scientific research, education, evaluation,
+    or analysis, including in the course of professional or commercial
+    activities, consistent with the limitations in Section 6.
+
+(b) View, inspect, and study the publicly available source code and
+    documentation.
+
+(c) Download, build, and run an unmodified copy of the Software privately
+    for noncommercial research and education, or for evaluation,
+    verification, and reproduction of scientific calculations or results,
+    including by persons affiliated with commercial organizations.
+
+(d) Run the supplied tests, reproduce numerical calculations, cite the
+    Software, and publish or share analyses, findings, and results
+    generated through these permitted activities, subject to applicable
+    law and the rights of third parties.
+
+You must retain applicable copyright, license, and attribution notices
+on copies of the Software made under this license.
+
+3. RIGHTS RESERVED
+
+Except as expressly permitted by this license, applicable law, or the
+terms of the platform on which the Software is published, you may not,
+without prior written permission from Raptor:
+
+(a) Modify, adapt, translate, or create derivative versions of the
+    Software or its protected portions.
+
+(b) Redistribute, sublicense, sell, rent, or otherwise supply the
+    Software or its protected portions to third parties.
+
+(c) Rehost the Software on another website, operate it as a hosted
+    service for others, embed it in another product or application, or
+    incorporate its protected source code into another product.
+
+(d) Use a locally downloaded copy for routine commercial operations,
+    paid services, or production deployment, beyond the evaluation,
+    verification, or reproducibility activities permitted in Section 2.
+
+(e) Remove copyright or license notices, or present the Software as
+    your own product or as endorsed by Raptor.
+
+All rights held by Raptor that are not expressly granted are reserved.
+The availability of the source code does not by itself grant additional
+permission to copy, modify, redistribute, or commercially deploy it.
+
+4. SCIENTIFIC METHODS, RESULTS, AND PLATFORM RIGHTS
+
+Nothing in this license restricts the independent implementation of
+scientific equations, published methods, mathematical models, or
+algorithms where those activities do not infringe Raptor's rights.
+
+Raptor does not claim ownership of the data you enter or the numerical
+results you independently generate using the Software solely because
+you use the Software.
+
+Nothing in this license limits rights available under applicable law,
+including fair use, or permissions granted under the applicable terms of
+GitHub or another repository platform. For example, public repositories
+may be viewed and forked within GitHub as its terms permit. This does
+not grant broader rights to redistribute or rehost the Software outside
+the platform.
+
+No right to use Raptor's trademarks, logos, or product names is granted,
+except as necessary for truthful identification, attribution, or citation.
+No patent license is granted by implication.
+
+5. THIRD-PARTY MATERIALS
+
+Third-party libraries, dependencies, and other materials included in
+or distributed with the Software are subject to their respective license
+terms. This license does not supersede those terms or restrict rights
+granted by the applicable third-party licenses. Their copyright and
+license notices must be preserved as required by those licenses.
+
+6. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, RAPTOR DISCLAIMS ALL
+WARRANTIES AND CONDITIONS, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT,
+ACCURACY, RELIABILITY, AND COMPLETENESS.
+
+The Software is a scientific research and educational model. It is not intended
+to determine fitness to drive, make alcohol-serving decisions, or serve
+as the basis for medical or legal decisions. Use of the Software does
+not create a professional, consulting, medical, or other advisory
+relationship with Raptor.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, RAPTOR AND ITS
+OFFICERS, EMPLOYEES, AND CONTRIBUTORS SHALL NOT BE LIABLE FOR DAMAGES
+OR LOSSES ARISING FROM OR RELATED TO THE SOFTWARE OR ITS USE, MISUSE,
+INABILITY TO BE USED, OR RELIANCE ON ITS RESULTS, WHETHER IN CONTRACT,
+TORT, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+WHERE LIABILITY CANNOT LAWFULLY BE EXCLUDED, IT IS LIMITED TO THE
+EXTENT PERMITTED BY APPLICABLE LAW.
+
+Raptor has no obligation to provide maintenance, support, or updates.
+
+7. ADDITIONAL PERMISSIONS AND TERMINATION
+
+Separate written permission may be obtained from Raptor for uses not
+authorized by this license, including redistribution, commercial
+deployment, integration into another product, or rehosting.
+
+The permissions granted by this license terminate upon material breach
+of its conditions, to the extent permitted by applicable law. They do
+not affect any independent rights under applicable law, third-party
+licenses, or applicable repository platform terms.
+
+For additional permissions, contact Raptor Pharm & Tox, Ltd. through
+its official website.
