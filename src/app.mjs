@@ -144,6 +144,16 @@ $('saveConfig').onclick=()=>{try{const c=config();validate(c);download('raptor-b
 $('runConfig').onclick=()=>{if(result)download('raptor-bacsim-run-config.json',JSON.stringify({version:VERSION,config:result.config},null,2),'application/json');};
 $('importConfig').onclick=()=>$('file').click();
 $('file').onchange=async()=>{try{const file=$('file').files[0];if(!file)return;if(file.size>1000000)throw new Error('Configuration file too large.');const json=JSON.parse(await file.text());const c={...(json.config??json),step:(json.config??json).step??5};validate(c);apply(c);$('error').hidden=true;run();}catch(e){error('Import: '+e.message);}finally{$('file').value='';}};
-$('citationText').textContent='Burgoon LD. (2026). Raptor BACsim: A Monte Carlo Simulation Tool for Probabilistic Blood Alcohol Concentration Estimation (v1.0.6). Raptor Pharm & Tox, Ltd. '+location.origin+location.pathname+' DOI: N/A.';
+$('citationText').textContent =
+  'Burgoon LD. (2026). Raptor BACsim: A Monte Carlo Simulation Tool for Probabilistic Blood Alcohol Concentration Estimation (v1.0.6). Raptor Pharm & Tox, Ltd. '
+  + location.origin + location.pathname + ' DOI: ';
+
+const doiLink = document.createElement('a');
+doiLink.href = 'https://doi.org/10.5281/zenodo.25767556';
+doiLink.textContent = doiLink.href;
+doiLink.target = '_blank';
+doiLink.rel = 'noopener noreferrer';
+
+$('citationText').appendChild(doiLink);
 $('copyCitation').onclick=async()=>{try{await navigator.clipboard.writeText($('citationText').textContent);$('copyCitation').textContent='Copied';setTimeout(()=>$('copyCitation').textContent='Copy citation',1500);}catch{error('Clipboard unavailable. Select and copy the citation text.');}};
 apply(clone(example));run();
