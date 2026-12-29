@@ -1,0 +1,19 @@
+{
+  "name": "raptor-bacsim",
+  "version": "1.0.6",
+  "description": "Browser-based probabilistic Widmark modeling and Monte Carlo simulation",
+  "scripts": {
+    "build": "esbuild src/app.mjs --bundle --minify --outfile=dist/app.js && esbuild src/worker.mjs --bundle --minify --outfile=dist/worker.js",
+    "test": "node tests/model.test.mjs && node tests/reference_case.test.mjs"
+  },
+  "keywords": [],
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@stdlib/random-base-gamma": "^0.2.2",
+    "@stdlib/random-base-normal": "^0.2.2",
+    "d3": "^7.9.2",
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}
