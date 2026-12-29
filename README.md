@@ -7,6 +7,10 @@ Raptor BACsim is a web-hosted blood alcohol concentration (BAC) calculator, that
 
 The method is implemented in JavaScript using stdlib-js random distributions and D3 graphics. There are no user-data network requests, no computational backend, and no identifying case information. 
 
+# Hosted Version
+
+If you'd like to use Raptor BACsim, please see [Raptor BACsim](https://raptorpharmtox.com/bacsim/).
+
 ## Build and run
 
 Use Node.js 20+ and npm. Run `npm ci`, `npm run build`, and serve the dist directory using a static web server. The worker executes the Monte Carlo computation locally in the browser. No R or Python is required for the deployed tool.
